@@ -1,0 +1,82 @@
+[
+  {
+    "label": 0,
+    "label_name": "airplane",
+    "image_shape": [
+      32,
+      32
+    ]
+  },
+  {
+    "label": 5,
+    "label_name": "dog",
+    "image_shape": [
+      32,
+      32
+    ]
+  },
+  {
+    "label": 8,
+    "label_name": "ship",
+    "image_shape": [
+      32,
+      32
+    ]
+  },
+  {
+    "label": 6,
+    "label_name": "frog",
+    "image_shape": [
+      32,
+      32
+    ]
+  },
+  {
+    "label": 1,
+    "label_name": "automobile",
+    "image_shape": [
+      32,
+      32
+    ]
+  },
+  {
+    "label": 0,
+    "label_name": "airplane",
+    "image_shape": [
+      32,
+      32
+    ]
+  },
+  {
+    "label": 1,
+    "label_name": "automobile",
+    "image_shape": [
+      32,
+      32
+    ]
+  },
+  {
+    "label": 7,
+    "label_name": "horse",
+    "image_shape": [
+      32,
+      32
+    ]
+  },
+  {
+    "label": 6,
+    "label_name": "frog",
+    "image_shape": [
+      32,
+      32
+    ]
+  },
+  {
+    "label": 6,
+    "label_name": "frog",
+    "image_shape": [
+      32,
+      32
+    ]
+  }
+]

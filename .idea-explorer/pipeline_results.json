@@ -1,0 +1,27 @@
+{
+  "success": true,
+  "stages": {
+    "resource_finder": {
+      "success": true,
+      "completion_marker": "/data/hypogenicai/workspaces/multi-scale-nested-claude/.resource_finder_complete",
+      "outputs": {
+        "literature_review": "/data/hypogenicai/workspaces/multi-scale-nested-claude/literature_review.md",
+        "resources_catalog": "/data/hypogenicai/workspaces/multi-scale-nested-claude/resources.md",
+        "papers_dir": "/data/hypogenicai/workspaces/multi-scale-nested-claude/papers",
+        "datasets_dir": "/data/hypogenicai/workspaces/multi-scale-nested-claude/datasets",
+        "code_dir": "/data/hypogenicai/workspaces/multi-scale-nested-claude/code"
+      },
+      "log_file": "/data/hypogenicai/workspaces/multi-scale-nested-claude/logs/resource_finder_claude.log",
+      "transcript_file": "/data/hypogenicai/workspaces/multi-scale-nested-claude/logs/resource_finder_claude_transcript.jsonl",
+      "elapsed_time": 733.1658535003662
+    },
+    "experiment_runner": {
+      "success": true,
+      "return_code": 0,
+      "elapsed_time": 7882.087619781494,
+      "log_file": "/data/hypogenicai/workspaces/multi-scale-nested-claude/logs/execution_claude.log",
+      "transcript_file": "/data/hypogenicai/workspaces/multi-scale-nested-claude/logs/execution_claude_transcript.jsonl"
+    }
+  },
+  "work_dir": "/data/hypogenicai/workspaces/multi-scale-nested-claude"
+}

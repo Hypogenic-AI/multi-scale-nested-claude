@@ -1,0 +1,72 @@
+[
+  {
+    "label": 5,
+    "image_shape": [
+      28,
+      28
+    ]
+  },
+  {
+    "label": 6,
+    "image_shape": [
+      28,
+      28
+    ]
+  },
+  {
+    "label": 7,
+    "image_shape": [
+      28,
+      28
+    ]
+  },
+  {
+    "label": 4,
+    "image_shape": [
+      28,
+      28
+    ]
+  },
+  {
+    "label": 8,
+    "image_shape": [
+      28,
+      28
+    ]
+  },
+  {
+    "label": 3,
+    "image_shape": [
+      28,
+      28
+    ]
+  },
+  {
+    "label": 9,
+    "image_shape": [
+      28,
+      28
+    ]
+  },
+  {
+    "label": 1,
+    "image_shape": [
+      28,
+      28
+    ]
+  },
+  {
+    "label": 4,
+    "image_shape": [
+      28,
+      28
+    ]
+  },
+  {
+    "label": 5,
+    "image_shape": [
+      28,
+      28
+    ]
+  }
+]
